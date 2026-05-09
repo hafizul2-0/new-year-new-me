@@ -170,3 +170,77 @@
 .content button:hover{
   background: #f1f1f1;
 }
+
+#footer {
+  background-color: #151414;
+  margin-top: 130px;
+  color: #ffffff;
+}
+
+.footer-container {
+  display: flex;
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 230px 0;
+  gap: 330px;
+}
+.footer-container .social h2 {
+  font-size: 45px;
+  font-weight: bold;
+  line-height: auto;
+  color: #f8f8f8;
+  margin-bottom: 16px;
+}
+.social p {
+  font-size: 16px;
+  line-height: 26px;
+}
+#footer .contact {
+  margin-top: 24px;
+}
+#footer .contact p {
+  font-size: 16px;
+  line-height: 26px;
+  margin-bottom: 16px;
+}
+.social .icons {
+  margin-top: 32px;
+}
+.social .icons a {
+  margin-right: 17px;
+}
+
+.subscribe h2 {
+  font-size: 45px;
+  font-weight: bold;
+  line-height: auto;
+  color: #f8f8f8;
+  margin-bottom: 16px;
+}
+
+.subscribe input[type="email"] {
+  width: 325px;
+  font-size: 18px;
+  line-height: auto;
+  color: #f3f3f3;
+  padding: 22px;
+  background-color: #151414;
+  border: 2px solid white;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+.subscribe input[type="button"] {
+  padding: 20px 25px;
+  background-color: #005FAC;
+  border-radius: 5px;
+  border: none;
+  font-weight: 600;
+  font-size: 20px;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.subscribe input[type="button"]:hover{
+  background: #005091;
+}
