@@ -53,3 +53,40 @@
 .hero-content button:hover {
   background: #f1f1f1;
 }
+#failures{
+  padding-top: 130px;
+}
+.failure-container{
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  gap: 155px;
+  align-items: center;
+}
+.failure-container .image-box img{
+  width: 569px;
+  height: 722px;
+}
+.failure-info h1{
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.failure-info p{
+  font-size: 16px;
+  color: #444343;
+  line-height: 26px;
+  margin-bottom: 16px;
+}
+
+.failure-info .check-list p{
+  font-size: 16px;
+  color: #444343;
+  line-height: 26px;
+  margin-bottom: 8px;
+}
+.failure-info .check-list i{
+  color: #16D887;
+}
