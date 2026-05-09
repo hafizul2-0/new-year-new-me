@@ -90,3 +90,44 @@
 .failure-info .check-list i{
   color: #16D887;
 }
+
+#plans{
+  padding-top: 130px;
+}
+.plan-container{
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.plan-container h1{
+  font-size: 40px;
+  font-weight: bold;
+  line-height: auto;
+  margin-bottom: 50px;
+  text-align: center;
+}
+.plan-box img{
+  height: 92px;
+  width: 92px;
+}
+.plan-box{
+  display: flex;
+  gap: 85px;
+  text-align: center;
+  justify-content: space-between;
+}
+
+.plan-card h2{
+  font-size: 30px;
+  font-weight: bold;
+  line-height: auto;
+  color: #151414;
+  padding: 16px 0;
+}
+.plan-card p{
+  font-size: 25px;
+  font-weight: 600;
+  line-height: auto;
+  color: #737272;
+}
