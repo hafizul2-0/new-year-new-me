@@ -53,10 +53,10 @@
 .hero-content button:hover {
   background: #f1f1f1;
 }
-#failures{
+#failures {
   padding-top: 130px;
 }
-.failure-container{
+.failure-container {
   width: 71%;
   max-width: 1140px;
   margin: 0 auto;
@@ -64,70 +64,109 @@
   gap: 155px;
   align-items: center;
 }
-.failure-container .image-box img{
+.failure-container .image-box img {
   width: 569px;
   height: 722px;
 }
-.failure-info h1{
+.failure-info h1 {
   font-size: 40px;
   font-weight: bold;
   margin-bottom: 24px;
 }
 
-.failure-info p{
+.failure-info p {
   font-size: 16px;
   color: #444343;
   line-height: 26px;
   margin-bottom: 16px;
 }
 
-.failure-info .check-list p{
+.failure-info .check-list p {
   font-size: 16px;
   color: #444343;
   line-height: 26px;
   margin-bottom: 8px;
 }
-.failure-info .check-list i{
-  color: #16D887;
+.failure-info .check-list i {
+  color: #16d887;
 }
 
-#plans{
+#plans,
+#contact {
   padding-top: 130px;
 }
-.plan-container{
+.plan-container {
   width: 71%;
   max-width: 1140px;
   margin: 0 auto;
 }
 
-.plan-container h1{
+.plan-container h1 {
   font-size: 40px;
   font-weight: bold;
   line-height: auto;
   margin-bottom: 50px;
   text-align: center;
 }
-.plan-box img{
+.plan-box img {
   height: 92px;
   width: 92px;
 }
-.plan-box{
+.plan-box {
   display: flex;
   gap: 85px;
   text-align: center;
   justify-content: space-between;
 }
 
-.plan-card h2{
+.plan-card h2 {
   font-size: 30px;
   font-weight: bold;
   line-height: auto;
   color: #151414;
   padding: 16px 0;
 }
-.plan-card p{
+.plan-card p {
   font-size: 25px;
   font-weight: 600;
   line-height: auto;
   color: #737272;
+}
+.contact-container {
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+  background-image: url("images/gradient1.png"), url("images/watch.png");
+  background-size: cover;
+  background-position: left, center;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 60px;
+  border-radius: 8px;
+}
+.contact-container .social {
+  width: 460px;
+  color: white;
+}
+.contact-container .content h2 {
+  font-size: 40px;
+  font-weight: bold;
+  line-height: auto;
+  margin-bottom: 25px;
+  color: #FFFFFF;
+}
+.content button {
+  padding: 20px 25px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  border: none;
+  font-weight: 600;
+  font-size: 20px;
+  color: #005fac;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.content button:hover{
+  background: #f1f1f1;
 }
